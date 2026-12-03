@@ -1,0 +1,55 @@
+*{
+    box-sizing: border-box;
+}
+
+html{
+    font-size: 22px;
+}
+
+body{
+    background-color:antiquewhite;
+    margin: 0;
+    padding: 20px;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+a{
+    color: #654D3E;
+}
+a:hover{
+    color:black;
+}
+
+#ai-chat{
+    background-color: #C5C598;
+    border: 2px solid #334155;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+button{
+    background-color: #D9D28B;
+    border: 1px;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 5px;
+}
+button:hover{
+    background-color: #C092AD;
+}
+
+select,input,textarea,label{
+    color: #36415A;
+}
+.card {
+  background-color: #9A7E3B;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+#login-section {
+  max-width: 420px;
+  margin: 40px auto;
+}

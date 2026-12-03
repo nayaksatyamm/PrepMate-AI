@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PrepMate AI-Work-upload</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <header>
+        <a href="index.html">Dashboard</a>
+    </header>
+    <main>
+        <section id="submit">
+            <h2>Today's Work Update</h2>
+            <form>
+                <div>
+                    <label for="topic">Topic Name</label>
+                    <input type="text" id="topic">
+                </div>
+                <div>
+                    <label for="category">Subject Category:</label>
+                    <select id="category">
+                        <option value="frontend">Frontend</option>
+                        <option value="backend">Backend</option>
+                        <option value="dsa">DSA</option>
+                        <option value="aiml">AI/ML</option>
+                    </select>
+                </div>
+                <br>
+                <div>
+                 <label for="hours">Hours Studied</label>
+                 <input type="number" id="hours" step="0.5" min="0.5" max="12" value="1.5">
+                </div>
+                <br>
+
+                <div>
+                    <label for="notes">Upload Notes:</label>
+                    <input type="file" id="notes">
+                </div>
+                <br>
+                
+                <button type="submit">Save Study Log</button>
+                
+            </form>
+            </section>
+    </main>
+    
+</body>
+</html>

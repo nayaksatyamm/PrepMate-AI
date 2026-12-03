@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>PrepMate AI</title>
+        <link rel="stylesheet" href="main.css" type="text/css">
+    </head>
+
+    <body>
+        <h1>PrepMate.AI</h1>
+        <p>Welcome back, Mates!</p>
+        <nav>
+        <ul>
+            <li><abbr title="Refresh Home Page"><a href="index.html">Dashboard</a></abbr></li>
+            <li><abbr title="Upload Todays Work"><a href="upload.html">Today's Work</a></abbr></li>
+            <li><abbr title="Shows Previous Work Logs"><a href="studylog.html">Study Logs</a></abbr></li>
+            <li><abbr title="Opens Room Chat"><a href="teamroom.html">Team Room</a></abbr></li>
+            <li><abbr title="Go to the Login page"><a href="login.html">Login Page</a></abbr></li>
+            <li><abbr title="Interact With Your AI Mentor"><a href="aichat.html">AI Mentor</a></abbr></li>
+        </ul>
+        </nav>
+        <hr>
+
+        <main>
+        <section id="overview">
+            <h2>Overview</h2>
+            <article>
+            <h3>ML Readiness Score : </h3>
+             <p>78.92%</p> 
+            <h3>Study Streak : </h3>
+             <p>5 Hours</p>
+            <h3>Hours Logged This Week : </h3>
+             <p>17 Hours</p>
+            <h3>Pending Team Tasks : </h3>
+             <p>3</p>
+            </article>
+        </section>
+
+        <hr>
+
+        <section id="upload">
+            <h2>Today's Work Update</h2>
+            <form>
+                <div>
+                    <label for="topic">Topic Name</label>
+                    <input type="text" id="topic">
+                </div>
+                <div>
+                    <label for="category">Subject Category:</label>
+                    <select id="category">
+                        <option value="frontend">Frontend</option>
+                        <option value="backend">Backend</option>
+                        <option value="dsa">DSA</option>
+                        <option value="aiml">AI/ML</option>
+                    </select>
+                </div>
+                <br>
+                <div>
+                 <label for="hours">Hours Studied</label>
+                 <input type="number" id="hours" step="0.5" min="0.5" max="12" value="1.5">
+                </div>
+                <br>
+
+                <div>
+                    <label for="notes">Upload Notes:</label>
+                    <input type="file" id="notes">
+                </div>
+                <br>
+                
+                <button type="submit">Save Study Log</button>
+                
+            </form>
+            </section>
+
+            <hr>
+
+            <section id="task-table">
+                <h2>Recent Study Logs and Task Table</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Topic</th>
+                            <th>Hours</th>
+                            <th>Assigned To</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>03/12/26</td>
+                            <td>Semantic Tags</td>
+                            <td>2.0</td>
+                            <td>You</td>
+                            <td>Completed</td>
+                        </tr>
+                        <tr>
+                            <td>24/11/26</td>
+                            <td>Design Log-in UI</td>
+                            <td>1.5</td>
+                            <td>Teammate 1</td>
+                            <td>In Progress</td>
+                        </tr>
+                        <tr>
+                            <td>01/12/26</td>
+                            <td>Audit Database</td>
+                            <td>3.5</td>
+                            <td>Teammate 2</td>
+                            <td>To-Do</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+
+        <hr>
+
+        <aside id="ai-chat">
+            <h2>AI Mentor & Team Chat</h2>
+            <ul>
+                <li><strong>Teammate 1:</strong> Can someone review the login fotm structure?</li>
+                <li><strong>@ai:</strong> 1 task completed, 1 un progress, 1 pending</li>
+            </ul>
+                <form>
+                    <textarea rows="3" cols="40" placeholder="Ask AI or typr @ai to summarise tasks..."></textarea>
+                    <br>
+                    <button type="submit">Send</button>
+                </form>
+        </aside>
+    </body>
+</html>
